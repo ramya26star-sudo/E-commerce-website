@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>My Store</h1>
+
+  <div class="cart-box">
+    🛒 Cart: <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+  <div class="card">
+    <img src="images/pic1.jpg">
+    <h3>Shoes</h3>
+    <p>₹1200</p>
+    <button onclick="addToCart('Men shoes',1200)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/pic2.webp">
+    <h3>Headphone</h3>
+    <p>₹2500</p>
+    <button onclick="addToCart('Headphone',2500)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/pic3.jpg">
+    <h3>Watch</h3>
+    <p>₹3000</p>
+    <button onclick="addToCart('Watch',3000)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/pic4.jpg">
+    <h3>Sunglass</h3>
+    <p>₹1800</p>
+    <button onclick="addToCart('Glass',1800)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/pic5.jpg">
+    <h3>T-shirts</h3>
+    <p>₹1000</p>
+    <button onclick="addToCart('T-shirt',1000)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/pic6.jpg">
+    <h3>Bellies</h3>
+    <p>₹850</p>
+    <button onclick="addToCart('Women shoes',850)">Add to Cart</button>
+  </div>
+
+</section>
+
+<!-- CART VIEW -->
+<section class="cart">
+  <h2>Your Cart</h2>
+  <div id="cart-items"></div>
+
+  <h3>Total: ₹<span id="total">0</span></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
